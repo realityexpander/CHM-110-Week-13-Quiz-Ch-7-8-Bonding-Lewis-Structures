@@ -2,6 +2,8 @@
 
 A randomized, single-page study quiz for **CHM-110**, based on **OpenStax Chemistry 2e, Chapters 7–8** and the Week 13 course quiz.
 
+Live app at: https://realityexpander.github.io/CHM-110-Week-13-Quiz-Ch-7-8-Bonding-Lewis-Structures/
+
 ## Features
 
 - Randomized questions and answer choices, including matching and multi-step problems
